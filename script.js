@@ -153,7 +153,7 @@ const projects = [
       en: "A premium bilingual (Arabic & English) gym website with a demo membership-management dashboard. All data is fictional; built with HTML, CSS and JavaScript.",
     },
     image: "",
-    code: "https://github.com/mohammedelsherben/iron-house-fitness",
+    code: "", // the repository is private since 2026-11-26
     live: "https://iron-house-fitness.vercel.app",
   },
   {
