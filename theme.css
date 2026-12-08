@@ -1,55 +1,63 @@
 /* ==========================================================
-   الهوية البصرية / Visual identity
+   الهوية البصرية / Visual identity — "Paper & Ink"
    غيّر الألوان والخطوط من هنا فقط، وكل الموقع يتغير معها.
    Change colors and fonts here only; the whole site follows.
    ========================================================== */
 
-@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap");
 
 :root {
   /* الألوان / Colors */
-  --bg: #F7F7FB;
-  --surface: #FFFFFF;
-  --text: #1E1B4B;
-  --text-muted: #6B7280;
-  --primary: #6D5DFC;
-  --secondary: #22D3EE;
-  --accent: #F472B6;       /* يُستخدم بقلة / use sparingly */
-  --link: #5B4AE8;         /* نسخة أغمق من الأساسي للنصوص الصغيرة */
-  --gradient: linear-gradient(135deg, #6D5DFC, #22D3EE);
+  --bg: #F4F1EA;            /* paper */
+  --surface: #FFFDF8;
+  --text: #1A1A1A;          /* ink */
+  --text-muted: #5C5852;
+  --primary: #C2410C;       /* burnt orange: highlights, hover, focus */
+  --secondary: #5C5852;
+  --accent: #C2410C;        /* يُستخدم بقلة / use sparingly */
+  --link: #9A3412;          /* darker orange for small text */
+  --gradient: #1A1A1A;      /* solid ink fill for buttons and active states */
+  --on-primary: #F4F1EA;    /* text on the ink fill */
 
   /* مشتقات / Derived */
-  --border: rgba(109, 93, 252, 0.16);
-  --shadow: 0 10px 30px rgba(30, 27, 75, 0.08);
-  --glow: 0 14px 36px rgba(109, 93, 252, 0.32);
-  --nav-bg: rgba(247, 247, 251, 0.8);
-  --orb-opacity: 0.5;
+  --border: rgba(26, 26, 26, 0.14);
+  --shadow: 0 8px 24px rgba(26, 26, 26, 0.06);
+  --glow: 0 8px 20px rgba(26, 26, 26, 0.14);
+  --spot: rgba(194, 65, 12, 0.08);
+  --nav-bg: rgba(244, 241, 234, 0.88);
+  --orb-opacity: 0;
 
   /* الخطوط / Fonts */
-  --font-en-heading: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-en-heading: "Fraunces", Georgia, serif;
   --font-en-body: "Inter", system-ui, sans-serif;
-  --font-ar: "IBM Plex Sans Arabic", "Cairo", system-ui, sans-serif;
+  --font-ar-heading: "Noto Naskh Arabic", "IBM Plex Sans Arabic", serif;
+  --font-ar: "IBM Plex Sans Arabic", system-ui, sans-serif;
   --font-mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
 }
 
-/* الوضع الليلي / Dark mode (navy, not black) */
+/* الوضع الليلي / Dark mode: the same paper and ink, inverted */
 [data-theme="dark"] {
-  --bg: #0E1330;
-  --surface: #171D45;
-  --text: #E8E9FF;
-  --text-muted: #9AA1C7;
-  --link: #A99FFF;
-  --border: rgba(138, 125, 255, 0.24);
-  --shadow: 0 10px 30px rgba(6, 9, 30, 0.4);
-  --glow: 0 14px 36px rgba(109, 93, 252, 0.45);
-  --nav-bg: rgba(14, 19, 48, 0.8);
-  --orb-opacity: 0.32;
+  --bg: #161513;
+  --surface: #201E1B;
+  --text: #EDE8DD;
+  --text-muted: #A39E94;
+  --primary: #F08A54;
+  --secondary: #A39E94;
+  --accent: #F08A54;
+  --link: #F4A37A;
+  --gradient: #EDE8DD;
+  --on-primary: #161513;
+  --border: rgba(237, 232, 221, 0.14);
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --glow: 0 8px 20px rgba(0, 0, 0, 0.45);
+  --spot: rgba(240, 138, 84, 0.10);
+  --nav-bg: rgba(22, 21, 19, 0.88);
 }
 
 /* الخط حسب اللغة / Font by language */
 html[lang="ar"] {
   --font-body: var(--font-ar);
-  --font-heading: var(--font-ar);
+  --font-heading: var(--font-ar-heading);
 }
 html[lang="en"] {
   --font-body: var(--font-en-body);

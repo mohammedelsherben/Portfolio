@@ -231,7 +231,7 @@ function render() {
 const themeMeta = document.querySelector('meta[name="theme-color"]');
 function applyTheme(dark) {
   document.documentElement.dataset.theme = dark ? "dark" : "light";
-  themeMeta.content = dark ? "#0E1330" : "#F7F7FB";
+  themeMeta.content = dark ? "#161513" : "#F4F1EA";
 }
 applyTheme(document.documentElement.dataset.theme === "dark");
 
