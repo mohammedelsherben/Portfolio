@@ -1,65 +1,63 @@
 /* ==========================================================
-   الهوية البصرية / Visual identity — "Paper & Ink"
+   الهوية البصرية / Visual identity — "Slanted Green"
    غيّر الألوان والخطوط من هنا فقط، وكل الموقع يتغير معها.
    Change colors and fonts here only; the whole site follows.
    ========================================================== */
 
-@import url("https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap");
-
 :root {
+  color-scheme: light;
   /* الألوان / Colors */
-  --bg: #F4F1EA;            /* paper */
-  --surface: #FFFDF8;
-  --text: #1A1A1A;          /* ink */
-  --text-muted: #5C5852;
-  --primary: #C2410C;       /* burnt orange: highlights, hover, focus */
-  --secondary: #5C5852;
-  --accent: #C2410C;        /* يُستخدم بقلة / use sparingly */
-  --link: #9A3412;          /* darker orange for small text */
-  --gradient: #1A1A1A;      /* solid ink fill for buttons and active states */
-  --on-primary: #F4F1EA;    /* text on the ink fill */
+  --bg: #F4FBFB;
+  --band: #E0F0F0;          /* slanted stripes behind the page */
+  --surface: #FFFFFF;
+  --text: #1E3533;
+  --text-muted: #4A6360;
+  --accent: #0E665D;        /* headings, links, lines */
+  --on-accent: #FFFFFF;
+  --link: #0E665D;
+  --panel: #0E665D;         /* green shapes and buttons, the same in both modes */
+  --on-panel: #FFFFFF;
 
   /* مشتقات / Derived */
-  --border: rgba(26, 26, 26, 0.14);
-  --shadow: 0 8px 24px rgba(26, 26, 26, 0.06);
-  --glow: 0 8px 20px rgba(26, 26, 26, 0.14);
-  --spot: rgba(194, 65, 12, 0.08);
-  --nav-bg: rgba(244, 241, 234, 0.88);
-  --orb-opacity: 0;
+  --border: rgba(14, 102, 93, 0.16);
+  --border-strong: rgba(14, 102, 93, 0.34);
+
+  /* الميل / Slant: mirrored in Arabic */
+  --skew: -15deg;
+  --band-angle: 105deg;
 
   /* الخطوط / Fonts */
-  --font-en-heading: "Fraunces", Georgia, serif;
-  --font-en-body: "Inter", system-ui, sans-serif;
-  --font-ar-heading: "Noto Naskh Arabic", "IBM Plex Sans Arabic", serif;
+  --font-en-heading: "Hanken Grotesk", system-ui, sans-serif;
+  --font-en-body: "Hanken Grotesk", system-ui, sans-serif;
+  --font-ar-heading: "Alexandria", "IBM Plex Sans Arabic", sans-serif;
   --font-ar: "IBM Plex Sans Arabic", system-ui, sans-serif;
-  --font-mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
 }
 
-/* الوضع الليلي / Dark mode: the same paper and ink, inverted */
+/* الوضع الليلي / Dark mode */
 [data-theme="dark"] {
-  --bg: #161513;
-  --surface: #201E1B;
-  --text: #EDE8DD;
-  --text-muted: #A39E94;
-  --primary: #F08A54;
-  --secondary: #A39E94;
-  --accent: #F08A54;
-  --link: #F4A37A;
-  --gradient: #EDE8DD;
-  --on-primary: #161513;
-  --border: rgba(237, 232, 221, 0.14);
-  --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-  --glow: 0 8px 20px rgba(0, 0, 0, 0.45);
-  --spot: rgba(240, 138, 84, 0.10);
-  --nav-bg: rgba(22, 21, 19, 0.88);
+  color-scheme: dark;
+  --bg: #0B1C1A;
+  --band: #102825;
+  --surface: #14322E;
+  --text: #E3F1EF;
+  --text-muted: #9DBDB8;
+  --accent: #7FD1C3;
+  --on-accent: #0B1C1A;
+  --link: #7FD1C3;
+  --border: rgba(127, 209, 195, 0.18);
+  --border-strong: rgba(127, 209, 195, 0.36);
 }
 
 /* الخط حسب اللغة / Font by language */
 html[lang="ar"] {
   --font-body: var(--font-ar);
   --font-heading: var(--font-ar-heading);
+  --heading-style: normal;
+  --skew: 15deg;
+  --band-angle: 255deg;
 }
 html[lang="en"] {
   --font-body: var(--font-en-body);
   --font-heading: var(--font-en-heading);
+  --heading-style: italic;
 }

@@ -1,0 +1,6 @@
+*.md
+build.mjs
+content.mjs
+.claude
+.superpowers
+.backup
