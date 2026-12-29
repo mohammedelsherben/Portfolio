@@ -8,6 +8,12 @@
       "source": "/",
       "destination": "/en/",
       "permanent": false,
+      "has": [{ "type": "cookie", "key": "lang", "value": "en" }]
+    },
+    {
+      "source": "/",
+      "destination": "/en/",
+      "permanent": false,
       "has": [{ "type": "header", "key": "accept-language", "value": ".*[a-zA-Z].*" }],
       "missing": [
         { "type": "header", "key": "accept-language", "value": "(.*,\\s*)?[aA][rR]([-;,\\s].*)?" },
