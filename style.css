@@ -95,9 +95,6 @@ html[lang="en"] .role { font-size: 1rem; letter-spacing: 0.13em; text-transform:
 .quick { display: flex; flex-wrap: wrap; gap: 6px 28px; margin-top: 44px; }
 .quick a { display: inline-block; font-family: var(--font-en-body); color: var(--accent); background-size: 0 1px; }
 .quick a:hover { background-size: 100% 1px; }
-.clock { color: var(--text-muted); font-variant-numeric: tabular-nums; }
-/* Room for the time before the script fills it in, so the line does not jump. */
-.clock time { display: inline-block; min-width: 4.6em; }
 .portrait { position: relative; align-self: stretch; }
 .portrait .panel { top: -220px; bottom: 60px; width: 76%; inset-inline-end: 0; }
 .portrait img {

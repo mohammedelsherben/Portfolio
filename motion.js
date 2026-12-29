@@ -41,17 +41,7 @@
   atTop();
   addEventListener("scroll", atTop, { passive: true });
 
-  // ---------- Cairo clock and year ----------
-  const clock = $("[data-clock]");
-  if (clock) {
-  const time = clock.querySelector("time");
-  const format = new Intl.DateTimeFormat(clock.dataset.clock === "ar" ? "ar-EG-u-nu-latn" : "en-GB", {
-    timeZone: "Africa/Cairo", hour: "numeric", minute: "2-digit", hour12: clock.dataset.clock === "ar",
-  });
-  const tick = () => { time.textContent = format.format(new Date()); };
-  tick();
-  setInterval(tick, 10000);
-  }
+  // ---------- Year ----------
   $("[data-year]").textContent = new Date().getFullYear();
 
   // ---------- Agent demo (scripted simulation) ----------

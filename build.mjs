@@ -89,7 +89,6 @@ function front(lang, t) {
         <p class="cta"><a class="btn" href="#projects">${esc(t.seeWork)}</a> <a class="text-link" href="#contact">${esc(t.workTogether)}</a></p>
         <ul class="quick">
           ${site.links.slice(0, 4).map((l) => `<li>${ext(l.href, l.label)}</li>`).join("\n          ")}
-          <li class="clock" data-clock="${lang}">${esc(t.city)} <time></time></li>
         </ul>
       </div>
       <div class="portrait">
